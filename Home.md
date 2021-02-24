@@ -20,6 +20,10 @@ You will need to include the JavaScript file and CSS Style Sheet in the head of 
 
 `<script src="src/calendarjs.js"></script>`
 
+You will also need to set the page character encoding to UTF-8.  This can be included in the head of your HTML as follows:
+
+`<meta charset="utf-8" />`
+
 
 # Creating a container DIV:
 
