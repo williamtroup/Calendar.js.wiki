@@ -2,6 +2,8 @@
 
 Cookie.js is a lightweight JavaScript library for creating highly configurable and customizable calendars!  Features include:
 
+![CalendarJs](https://saunterjs.co.uk/images/calendarjs.png)
+
 - Event adding, updating, and removing.
 - Full API support via public functions.
 - Drag and Drop support for events.
