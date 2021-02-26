@@ -7,9 +7,11 @@ Cookie.js is a lightweight JavaScript library for creating highly configurable a
 - Event adding, updating, and removing.
 - Full API support via public functions.
 - Drag and Drop support for events.
-- Configurable text.
+- Configurable text for translations.
 - Day, Week, Month, and All Events views.
-- Fully styled in CSS (including the buttons).
+- Fully styled in CSS/SASS (including the buttons).
+- Custom events for actions (adding/updating/removing events, skipping months, etc).
+- Export to CSV (more formats coming).
 
 
 # Getting Started:
