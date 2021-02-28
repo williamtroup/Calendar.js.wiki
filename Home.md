@@ -11,7 +11,7 @@ Cookie.js is a lightweight JavaScript library for creating highly configurable a
 - Day, Week, Month, and All Events views.
 - Fully styled in CSS/SASS (including the buttons).
 - Custom events for actions (adding/updating/removing events, skipping months, etc).
-- Export to CSV (more formats coming).
+- Export to CSV, XML, JSON and TEXT.
 
 
 # Getting Started:
