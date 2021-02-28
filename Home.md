@@ -12,6 +12,7 @@ Cookie.js is a lightweight JavaScript library for creating highly configurable a
 - Fully styled in CSS/SASS (including the buttons).
 - Custom events for actions (adding/updating/removing events, skipping months, etc).
 - Export to CSV, XML, JSON and TEXT.
+- Full-screen mode.
 
 
 # Getting Started:
