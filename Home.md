@@ -1,6 +1,6 @@
 **Welcome to the Calendar.js!**
 
-Cookie.js is a lightweight JavaScript library for creating highly configurable and customizable calendars!  Features include:
+Calendar.js is a lightweight JavaScript library for creating highly configurable and customizable calendars!  Features include:
 
 ![CalendarJs](https://saunterjs.co.uk/images/calendarjs.png)
 
