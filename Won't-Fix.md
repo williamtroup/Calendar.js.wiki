@@ -1,1 +1,1 @@
-1. Support for older browsers (such as Internet Explorer 9+, and classic Edge) has been dropped, so any issues found for these browsers will not be fixed, unless an issue is found that effects modern browsers as well.
+1. Support for older browsers (such as Internet Explorer 9+, and classic Edge) has been dropped, so any issues found for these browsers will not be fixed, unless an issue is found that affects modern browsers as well.
