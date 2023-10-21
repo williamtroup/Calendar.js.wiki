@@ -1,5 +1,3 @@
-**Welcome to the Calendar.js!**
+This wiki is used to track practices for the Calendar.js project.
 
-Calendar.js is a javascript drag & drop event calendar, that is fully responsive and compatible with all modern browsers.
-
-For full details on setting up and using Calendar.js, please refer to our GitBug page [here](https://williamtroup.github.io/Calendar.js/).
+See the list at right for the current pages.
