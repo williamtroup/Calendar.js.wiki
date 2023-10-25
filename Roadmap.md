@@ -14,3 +14,5 @@
 3. Redesigned All Events view! This view feels a little dated and doesn't offer the same functionality as the other views.
 
 4. New default style! The black style was something we came up with early on, so a new look is required.
+
+5. Settings will be adjusted so that they can applied to different views (for example, tooltips for the Full Day view can be set differently to the tooltips on the Full Week view).
